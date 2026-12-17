@@ -206,7 +206,8 @@ export const layouts = {
       exams: {
         class: "area for support",
         title: "Examination and Assessments",
-        content: `                
+        content: ` <p> It is assumed that this student will not be required to sit formal timed exams, but may need to request extensions to coursework submission dates. <./p>
+                
                 Once selected, support recommendations will automatically be inserted here.
                 
                                 
